@@ -15,11 +15,11 @@
 
 [My controller is complaining about flaps] (https://github.com/olinrobotics/Lavabot/wiki/Controller-Fixes)
 
-![Controller Image 1] ()
+![Controller Image 1] (https://github.com/olinrobotics/Lavabot/blob/master/images/Transmitter1.JPG?raw=true)
 
 * Center both sticks
 
-![Controller Image 2] ()
+![Controller Image 2] (https://github.com/olinrobotics/Lavabot/blob/master/images/Transmitter2.JPG?raw=true)
 
 * Plug in the vehicle’s battery. The light on the Pixhawk should flash, and the buzzer will play a sequence of notes.
 
