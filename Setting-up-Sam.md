@@ -12,3 +12,39 @@
 * Shake the vehicle or turn it upside down to check if anything comes loose. Secure any loose and dangling wires/components.
 
 * Turn on the controller, making sure that the left stick (throttle) is centered and down. Double check the screen to make sure you have selected the correct vehicle.
+
+[My controller is complaining about flaps] (https://github.com/olinrobotics/Lavabot/wiki/Controller-Fixes)
+
+![Controller Image 1] ()
+
+* Center both sticks
+
+![Controller Image 2] ()
+
+* Plug in the vehicle’s battery. The light on the Pixhawk should flash, and the buzzer will play a sequence of notes.
+
+* If you have telemetry equipment plugged into your Pixhawk, plug the paired telemetry unit into your computer’s USB port. If this is the first time you’re using this pair of telemetry radios on your computer, you will also have to install drivers.
+
+* Select the COM port you’ll be using in the dropdown menu next to the Connect button, in the top right corner of Mission Planner. Then, click Connect.
+
+* Your parameters will now load.
+
+* Make sure your controller has been calibrated here.
+
+* Make sure your “flight” modes are set correctly, as shown here.
+
+* Your main mode should be Manual or Learning, with your secondary mode being Auto, and your tertiary mode being Hold.
+
+Read more about control modes for ArduRover here
+
+* If this is the vehicle’s maiden journey, or if it recently had a bad crash, recalibrate the accelerometers in the Pixhawk.
+
+How to calibrate the accelerometers.
+
+* Double check that both controller sticks are centered and place the robot on the ground. Now press and hold the safety switch until it glows a solid red when you let go of it.
+
+* Navigate to the “Actions” tab in the left hand menu. It should be the second tab in the window.
+
+* Warn everyone that you’re arming the robot, then press the “Arm” button. The buzzer will play a long, low note, indicating that the robot is armed. The vehicle may now move unexpectedly, so be cautious when approaching it.
+
+My buzzer played two unhappy notes and didn’t arm.
