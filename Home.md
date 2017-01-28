@@ -6,7 +6,6 @@ LavaBot is a research group in the Olin Intelligent Vehicles Lab, under Prof. An
 ## Samwise: The Track T-Rex
 ![Samwise: The Track T-Rex] (https://github.com/olinrobotics/Lavabot/blob/master/images/2016.7.14_Lavabot.JPG?raw=true)
 
-## Watch Sam Drive 
 [Watch Sam Drive] (https://drive.google.com/file/d/0B6cEozG9ml5MSk1rZzdiLUs0TVE/view)
 
 ## Frodo: The F550 Flamewheel Hexacopter
@@ -27,5 +26,4 @@ Our current fiducial detection system (AR_toolkit) is capable of tracking and de
 
 ![Image Recognition] (https://github.com/olinrobotics/Lavabot/blob/master/images/2016.7.28_ImageRecognition_Tracking.JPG?raw=true)
 
-## See our code in action
 [See our code in action](https://drive.google.com/file/d/0B6cEozG9ml5MRDA3VThmT3BteWM/view)
