@@ -2,10 +2,10 @@
 
 * Double check the vehicle to make sure all wires are plugged in properly. At minimum, your vehicle should have…
 
-1. Power from the battery to the Pixhawk flight controller and the Sabertooth motor controller
-2. A transceiver
-3. safety switch
-4. buzzer
+     1. Power from the battery to the Pixhawk flight controller and the Sabertooth motor controller
+     2. A transceiver
+     3. safety switch
+     4. buzzer
 
 * Check for loose components, especially near the motors and gear train.
 
