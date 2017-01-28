@@ -1,13 +1,13 @@
-Index
-My motors are not responding to the transmitter commands
+# Troubleshooting Guide Topics
+* My motors are not responding to the transmitter commands
 
-My motors are obeying the transmitter commands, but they’re acting strangely.
+* My motors are obeying the transmitter commands, but they’re acting strangely.
 
-I can’t even arm my rover because my motors go beserk whenever I try.
+* I can’t even arm my rover because my motors go beserk whenever I try.
 
-I can’t disarm my rover.
+* I can’t disarm my rover.
 
-My motors are not responding to the transmitter commands.
+## My motors are not responding to the transmitter commands.
 Double check the robot. Is it armed? If not, please disengage all safeties and arm the robot before proceeding.
 
 Double check your RC channel mapping, following these instructions. Olin College uses controller configuration 2, as do most American controllers. You may need to remap the controls if your RC channels don’t correspond to the right configuration in Mission Planner.
@@ -16,7 +16,7 @@ If your RC channels are mapped to the correct configuration, check that the batt
 
 Now check your power supply. Has your emergency switch flipped, cutting current to the motors? Has your fuse blown, cutting current to the motors? Does anything feel warm to the touch? If any component feels hot, turn your robot off immediately and disconnect the battery. You may have an electrical short.
 
-My motors are obeying the transmitter commands, but they’re acting strangely.
+## My motors are obeying the transmitter commands, but they’re acting strangely.
 Double check your RC channel mapping, following these instructions. Olin College uses controller configuration 2, as do most American controllers. You may need to remap the controls if your RC channels don’t correspond to the right configuration in Mission Planner.
 
 Now check your motor controller. Olin College uses the Sabertooth 2x12, which has 6 DIP switches that control how it is configured.
@@ -33,8 +33,8 @@ To read more about skid steer parameters and tuning, click here.
 
 To read more about DIP switches, click here.
 
-I can’t even arm my rover because my motors go beserk whenever I try.
+## I can’t even arm my rover because my motors go beserk whenever I try.
 Before you initially turn on your rover, center both controller sticks. Your motor controller determines the “neutral” stick configuration from your current stick position when it starts up. If your sticks are completely depressed, the rover will only be able to drive forwards.
 
-I can’t disarm my rover.
+## I can’t disarm my rover.
 Did you use the arm/disarm button under the “Actions” tab in Mission Planner? Controller disarming is not currently supported by Ardupilot for ground vehicles.
