@@ -35,4 +35,4 @@ To read more about DIP switches, click [here](https://www.dimensionengineering.c
 Before you initially turn on your rover, center both controller sticks. Your motor controller determines the “neutral” stick configuration from your current stick position when it starts up. If your sticks are completely depressed, the rover will only be able to drive forwards.
 
 ## I can’t disarm my rover.
-Did you use the arm/disarm button under the “Actions” tab in Mission Planner? Controller disarming is not currently supported by Ardupilot for ground vehicles.
+Did you use the arm/disarm button under the “Actions” tab in Mission Planner? Alternately, try the centering throttle stick and holding steering hard right for a minute or so.
