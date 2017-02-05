@@ -3,7 +3,7 @@
 
 * My motors are obeying the transmitter commands, but they’re acting strangely.
 
-* I can’t even arm my rover because my motors go beserk whenever I try.
+* I can’t even arm my rover because my motors go berserk whenever I try.
 
 * I can’t disarm my rover.
 
