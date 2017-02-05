@@ -34,7 +34,7 @@ If that doesn't get you online, there is a hackish way around it that should wor
 
 >dhclient eth0
 
-Then press Ctrl-O, press Enter, and then press Ctrl-X. (Those commands start the file save process, confirm the file name and actually save, and then exit nano text editor).
+Then press Ctrl-O, press Enter, and then press Ctrl-X. (Those commands start the file save process, confirm the file name and actually save, and then exit nano text editor, respectively). Then run `chmod +x /etc/init.d/configeth0.sh` followed by `update-rc.d configeth0.sh defaults 90`.
 
 Now restart your computer by typing `reboot` and pressing Enter. Give it a couple minutes to restart and hopefully it works!
 
