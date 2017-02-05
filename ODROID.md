@@ -22,9 +22,9 @@ You're looking for something like the bolded text (`inet addr:` followed by an I
 
 If you see everything else but that line, try running `dhclient eth0` to try obtaining an IP address. Then run `infconfig eth0` again.
 
-If you're able to get an IP address by running `dhclient`, but you keep losing it every time you restart, then you should try changing your network configuration file. [Follow the instructions here](https://wiki.debian.org/NetworkConfiguration#Setting_up_an_Ethernet_Interface) for that.
+If you're able to get an IP address by running `dhclient`, but you keep losing it every time you restart, then you should try changing your network configuration file. [Follow the instructions for automatically configuring the Ethernet interface](https://wiki.debian.org/NetworkConfiguration#Setting_up_an_Ethernet_Interface) (don't go the manual route unless you know what you're doing). After you've followed those instructions, run `service network-manager restart` to restart the networking service.
 
-If that doesn't work, there is a hackish way around it that should work. You can tell Linux to run the same commands you typed above automatically each time it boots. You're going to need to create a startup script in `/etc/init.d/`, so go ahead and type `nano /etc/init.d/configeth0.sh`. Then type the following into the new file:
+If that doesn't get you online, there is a hackish way around it that should work. You can tell Linux to run the same commands you typed in the beginning automatically each time it boots. You're going to need to create a startup script in `/etc/init.d/`, so go ahead and type `nano /etc/init.d/configeth0.sh`. Then type the following into the new file:
 
 >\#!/bin/bash
 
